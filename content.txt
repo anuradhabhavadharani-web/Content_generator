@@ -1,0 +1,11 @@
+NLP:
+Natural Language Processing is a branch of Artificial Intelligence that focuses on understanding human language.
+
+Machine Learning:
+Machine Learning allows computers to learn from data without being explicitly programmed.
+
+Artificial Intelligence:
+Artificial Intelligence enables machines to simulate human intelligence.
+
+Data Science:
+Data Science deals with extracting useful insights from data.
